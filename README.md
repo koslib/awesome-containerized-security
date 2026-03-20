@@ -76,6 +76,7 @@ Want to add something? Open a PR :)
 ## Runtime level security
 
 - [sysbox](https://github.com/nestybox/sysbox)
+- [brood-box](https://github.com/stacklok/brood-box) - CLI tool for running coding agents inside hardware-isolated microVMs, providing runtime-level security isolation with workspace snapshot diffing and egress control.
 
 
 ## Dependencies management

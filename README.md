@@ -1,4 +1,5 @@
 # awesome-containerized-security
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, verified rootfs assembly. 0.8 MB static binary, no daemon (MIT).
 A collection of tools to improve your containerized apps security posture.
 
 This aspires to be a curated list of awesome tools you can use in order to improve your security posture. The focus is on containerized applications. 
